@@ -10,7 +10,7 @@ readme = "README.md"
 license = {text = "MIT"}
 requires-python = ">=3.10"
 authors = [
-    {name = "Your Name", email = "your@email.com"},
+    {name = "Achal Verma", email = "achalvermaofficial08@gmail.com"},
 ]
 keywords = ["data-masking", "pii", "aadhaar", "pan", "ocr", "florence-2", "inpainting", "streamlit"]
 classifiers = [

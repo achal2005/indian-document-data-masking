@@ -32,7 +32,7 @@ RUN pip install --no-cache-dir --prefix=/install -r requirements.txt
 FROM python:3.12-slim AS runtime
 
 LABEL maintainer="Indian Document Data Masking Tool"
-LABEL org.opencontainers.image.source="https://github.com/yourusername/indian-document-data-masking"
+LABEL org.opencontainers.image.source="https://github.com/achal2005/indian-document-data-masking"
 LABEL org.opencontainers.image.description="AI-powered sensitive data detection and masking for Indian documents"
 
 WORKDIR /app

@@ -3,8 +3,8 @@
 > **AI-powered sensitive data detection and removal for Indian government documents.**
 > Built with Florence-2 VLM, LaMa Inpainting, and Streamlit.
 
-[![Security](https://github.com/yourusername/indian-document-data-masking/actions/workflows/security.yml/badge.svg)](https://github.com/yourusername/indian-document-data-masking/actions/workflows/security.yml)
-[![Docker](https://github.com/yourusername/indian-document-data-masking/actions/workflows/docker-publish.yml/badge.svg)](https://github.com/yourusername/indian-document-data-masking/actions/workflows/docker-publish.yml)
+[![Security](https://github.com/achal2005/indian-document-data-masking/actions/workflows/security.yml/badge.svg)](https://github.com/achal2005/indian-document-data-masking/actions/workflows/security.yml)
+[![Docker](https://github.com/achal2005/indian-document-data-masking/actions/workflows/docker-publish.yml/badge.svg)](https://github.com/achal2005/indian-document-data-masking/actions/workflows/docker-publish.yml)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
@@ -29,7 +29,7 @@
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/indian-document-data-masking.git
+git clone https://github.com/achal2005/indian-document-data-masking.git
 cd indian-document-data-masking
 
 # Create virtual environment
