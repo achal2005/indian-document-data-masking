@@ -1,0 +1,29 @@
+# Docker Compose for local development
+# Usage: docker compose up --build
+
+version: "3.9"
+
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: data-masker
+    ports:
+      - "8501:8501"
+    environment:
+      - DEVICE=cpu
+      - DEBUG=false
+    volumes:
+      # Mount HuggingFace cache so models persist across container restarts
+      - huggingface-cache:/home/appuser/.cache/huggingface
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8501/_stcore/health')"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+volumes:
+  huggingface-cache:
+    name: data-masker-hf-cache

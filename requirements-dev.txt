@@ -1,0 +1,21 @@
+# ══════════════════════════════════════════════════════════════
+# Development & Testing Dependencies
+# Install with: pip install -r requirements-dev.txt
+# ══════════════════════════════════════════════════════════════
+
+# --- Testing ---
+pytest>=8.3.0
+pytest-cov>=5.0.0
+pytest-mock>=3.14.0
+
+# --- Linting & Formatting ---
+ruff>=0.7.0
+
+# --- Type Checking ---
+mypy>=1.11.0
+
+# --- Security Auditing ---
+pip-audit>=2.7.0
+
+# --- Pre-commit Hooks ---
+pre-commit>=3.8.0

@@ -1,0 +1,153 @@
+# ══════════════════════════════════════════════════════════════
+# Indian Document Data Masking Tool — .gitignore
+# Optimized for AI/ML Python projects (2026 Edition)
+# ══════════════════════════════════════════════════════════════
+
+# ── Python ───────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ── AI / Model Weights (CRITICAL — Never commit these!) ─────
+# These files can be 100MB-10GB each. They should NEVER be
+# in the repository.  Users download them on first run via
+# HuggingFace Hub.
+*.pt
+*.pth
+*.onnx
+*.bin
+*.safetensors
+*.ckpt
+*.h5
+*.pb
+*.tflite
+*.mlmodel
+*.mar
+models/
+weights/
+checkpoints/
+
+# ── HuggingFace Cache ───────────────────────────────────────
+.cache/
+huggingface/
+hub/
+
+# ── Secrets & API Keys ──────────────────────────────────────
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+secrets/
+credentials/
+service-account*.json
+
+# ── Large Data Files ────────────────────────────────────────
+*.csv
+*.parquet
+*.arrow
+*.pkl
+*.pickle
+data/
+datasets/
+
+# ── Uploaded / Processed Documents (user data!) ─────────────
+uploads/
+downloads/
+output/
+masked_*/
+*.masked.*
+
+# ── PyInstaller ─────────────────────────────────────────────
+*.manifest
+*.spec
+
+# ── Testing & Coverage ──────────────────────────────────────
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# ── Type Checking ───────────────────────────────────────────
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pytype/
+
+# ── Virtual Environments ────────────────────────────────────
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.conda/
+
+# ── IDE / Editor ────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+
+# ── OS Files ────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ── Jupyter ─────────────────────────────────────────────────
+.ipynb_checkpoints
+
+# ── Streamlit ───────────────────────────────────────────────
+.streamlit/
+
+# ── Docker ──────────────────────────────────────────────────
+docker-compose.override.yml
+
+# ── Temporary Files ─────────────────────────────────────────
+*.tmp
+*.temp
+temp/
+tmp/
+*.log
+
+# ── Installer Logs ──────────────────────────────────────────
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ── Documentation Build ─────────────────────────────────────
+docs/_build/
+site/
